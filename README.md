@@ -13,20 +13,20 @@
 
 Evaluated on 349 held-out examples from FinancialPhraseBank + FiQA-SA:
 
-| Model | Precision | Recall | **F1** | Notes |
-|---|---|---|---|---|
-| VADER | 0.52 | 0.48 | **0.51** | General-purpose lexicon; no financial domain knowledge |
-| Loughran-McDonald | 0.64 | 0.47 | **0.47** | Finance lexicon; misses inter-word context |
-| FinBERT zero-shot | 0.79 | 0.75 | **0.76** | `ProsusAI/finbert` — no fine-tuning |
-| **FinBERT fine-tuned** | **0.92** | **0.92** | **0.92** | **+16.5 pp over zero-shot** |
+| Model                  | Precision| Recall   | **F1**   | Notes                                                  |
+|------------------------|----------|----------|----------|--------------------------------------------------------|
+| VADER                  | 0.52     | 0.48     | **0.51** | General-purpose lexicon; no financial domain knowledge |
+| Loughran-McDonald      | 0.64     | 0.47     | **0.47** | Finance lexicon; misses inter-word context             |
+| FinBERT zero-shot      | 0.79     | 0.75     | **0.76** | `ProsusAI/finbert` — no fine-tuning                    |
+| **FinBERT fine-tuned** | **0.92** | **0.92** | **0.92** | **+16.5 pp over zero-shot**                            |
 
 Per-class breakdown (fine-tuned model, 349 test examples):
 
-| Class | Precision | Recall | F1 | Support |
-|---|---|---|---|---|
-| negative | 0.83 | 0.86 | 0.85 | 74 |
-| neutral | 0.99 | 0.98 | **0.99** | 140 |
-| positive | 0.90 | 0.90 | 0.90 | 135 |
+| Class    | Precision | Recall | F1        | Support |
+|----------|-----------|--------|-----------|---------|
+| negative | 0.83      | 0.86   | 0.85      | 74      |
+| neutral  | 0.99      | 0.98   | **0.99**  | 140     |
+| positive | 0.90      | 0.90   | 0.90      | 135     |
 
 Confusion matrices and the full classification report: [`docs/benchmarks/`](docs/benchmarks/)
 
