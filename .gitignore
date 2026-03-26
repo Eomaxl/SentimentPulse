@@ -1,0 +1,44 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# HuggingFace cache
+~/.cache/huggingface/
+
+# Model weights (large binaries — reference HF Hub instead)
+models/finbert-finetuned/*.safetensors
+models/finbert-finetuned/*.bin
+models/finbert-finetuned/*.pt
+models/finbert-finetuned/*.pth
+models/finbert-finetuned/checkpoint-*/
+
+# Datasets cache
+data/combined/
+data/LoughranMcDonald_MasterDictionary.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Env files
+.env
+*.env.local
+
+# Claude Code settings
+.claude/
+
+# Node
+node_modules/
+sentiment_dashboard/dist/
+sentiment_dashboard/tsconfig*.tsbuildinfo
+
+# Python build artifacts
+*.egg-info/
+dist/
+build/
+
+
+# pytest cache
+.pytest_cache/

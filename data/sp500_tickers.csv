@@ -1,0 +1,51 @@
+ticker,company,sector
+AAPL,Apple Inc,Technology
+MSFT,Microsoft Corp,Technology
+NVDA,NVIDIA Corp,Technology
+AMZN,Amazon.com Inc,Consumer Discretionary
+GOOGL,Alphabet Inc,Communication Services
+GOOG,Alphabet Inc Class C,Communication Services
+META,Meta Platforms,Communication Services
+TSLA,Tesla Inc,Consumer Discretionary
+AVGO,Broadcom Inc,Technology
+JPM,JPMorgan Chase,Financials
+LLY,Eli Lilly,Health Care
+V,Visa Inc,Financials
+UNH,UnitedHealth Group,Health Care
+XOM,Exxon Mobil,Energy
+MA,Mastercard Inc,Financials
+JNJ,Johnson & Johnson,Health Care
+HD,Home Depot,Consumer Discretionary
+PG,Procter & Gamble,Consumer Staples
+COST,Costco Wholesale,Consumer Staples
+MRK,Merck & Co,Health Care
+ABBV,AbbVie Inc,Health Care
+CVX,Chevron Corp,Energy
+CRM,Salesforce Inc,Technology
+BAC,Bank of America,Financials
+NFLX,Netflix Inc,Communication Services
+AMD,Advanced Micro Devices,Technology
+KO,Coca-Cola Co,Consumer Staples
+PEP,PepsiCo Inc,Consumer Staples
+TMO,Thermo Fisher Scientific,Health Care
+WMT,Walmart Inc,Consumer Staples
+ACN,Accenture PLC,Technology
+MCD,McDonald's Corp,Consumer Discretionary
+CSCO,Cisco Systems,Technology
+ABT,Abbott Laboratories,Health Care
+GS,Goldman Sachs,Financials
+MS,Morgan Stanley,Financials
+NOW,ServiceNow Inc,Technology
+INTC,Intel Corp,Technology
+TXN,Texas Instruments,Technology
+QCOM,Qualcomm Inc,Technology
+AMGN,Amgen Inc,Health Care
+GE,GE Aerospace,Industrials
+RTX,RTX Corp,Industrials
+CAT,Caterpillar Inc,Industrials
+SPGI,S&P Global,Financials
+BLK,BlackRock Inc,Financials
+DE,Deere & Co,Industrials
+PFE,Pfizer Inc,Health Care
+T,AT&T Inc,Communication Services
+VZ,Verizon Communications,Communication Services

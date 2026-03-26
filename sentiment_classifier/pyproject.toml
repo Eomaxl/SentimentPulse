@@ -1,0 +1,27 @@
+[project]
+name = "sentiment-classifier"
+version = "0.1.0"
+description = "SentimentPulse Sentiment Classifier — FinBERT batch inference + spaCy NER → Kafka"
+requires-python = ">=3.11"
+
+[project.scripts]
+classifier = "classifier.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.dependencies]
+transformers = ">=4.41"
+torch = ">=2.3"
+kafka-python = ">=2.0"
+pydantic = ">=2.7"
+pydantic-settings = ">=2.2"
+spacy = ">=3.7"
+loguru = ">=0.7"
+prometheus-client = ">=0.20"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+]

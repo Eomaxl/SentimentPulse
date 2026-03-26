@@ -1,0 +1,49 @@
+SentimentPulse — Model Benchmark Report
+============================================================
+
+VADER (F1=0.5051)
+              precision    recall  f1-score   support
+
+    negative       0.57      0.34      0.42        74
+     neutral       0.52      0.60      0.56       140
+    positive       0.48      0.51      0.49       135
+
+    accuracy                           0.51       349
+   macro avg       0.52      0.48      0.49       349
+weighted avg       0.52      0.51      0.51       349
+
+
+Loughran-McDonald (F1=0.4731)
+              precision    recall  f1-score   support
+
+    negative       0.77      0.23      0.35        74
+     neutral       0.47      0.92      0.62       140
+    positive       0.67      0.27      0.38       135
+
+    accuracy                           0.52       349
+   macro avg       0.64      0.47      0.45       349
+weighted avg       0.61      0.52      0.47       349
+
+
+FinBERT zero-shot (F1=0.7584)
+              precision    recall  f1-score   support
+
+    negative       0.81      0.68      0.74        74
+     neutral       0.70      0.96      0.81       140
+    positive       0.88      0.61      0.72       135
+
+    accuracy                           0.77       349
+   macro avg       0.79      0.75      0.75       349
+weighted avg       0.79      0.77      0.76       349
+
+
+FinBERT fine-tuned (F1=0.9231)
+              precision    recall  f1-score   support
+
+    negative       0.83      0.86      0.85        74
+     neutral       0.99      0.98      0.99       140
+    positive       0.90      0.90      0.90       135
+
+    accuracy                           0.92       349
+   macro avg       0.91      0.91      0.91       349
+weighted avg       0.92      0.92      0.92       349

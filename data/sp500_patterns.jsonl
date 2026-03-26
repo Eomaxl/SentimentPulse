@@ -1,0 +1,207 @@
+{"label": "TICKER", "pattern": [{"text": "AAPL"}], "id": "AAPL"}
+{"label": "TICKER", "pattern": [{"lower": "aapl"}], "id": "AAPL"}
+{"label": "COMPANY", "pattern": [{"lower": "apple"}], "id": "AAPL"}
+{"label": "COMPANY", "pattern": [{"lower": "apple"}, {"lower": "inc"}], "id": "AAPL"}
+{"label": "TICKER", "pattern": [{"text": "MSFT"}], "id": "MSFT"}
+{"label": "TICKER", "pattern": [{"lower": "msft"}], "id": "MSFT"}
+{"label": "COMPANY", "pattern": [{"lower": "microsoft"}], "id": "MSFT"}
+{"label": "COMPANY", "pattern": [{"lower": "microsoft"}, {"lower": "corp"}], "id": "MSFT"}
+{"label": "TICKER", "pattern": [{"text": "NVDA"}], "id": "NVDA"}
+{"label": "TICKER", "pattern": [{"lower": "nvda"}], "id": "NVDA"}
+{"label": "COMPANY", "pattern": [{"lower": "nvidia"}], "id": "NVDA"}
+{"label": "COMPANY", "pattern": [{"lower": "nvidia"}, {"lower": "corp"}], "id": "NVDA"}
+{"label": "TICKER", "pattern": [{"text": "AMZN"}], "id": "AMZN"}
+{"label": "TICKER", "pattern": [{"lower": "amzn"}], "id": "AMZN"}
+{"label": "COMPANY", "pattern": [{"lower": "amazon.com"}], "id": "AMZN"}
+{"label": "COMPANY", "pattern": [{"lower": "amazon.com"}, {"lower": "inc"}], "id": "AMZN"}
+{"label": "TICKER", "pattern": [{"text": "GOOGL"}], "id": "GOOGL"}
+{"label": "TICKER", "pattern": [{"lower": "googl"}], "id": "GOOGL"}
+{"label": "COMPANY", "pattern": [{"lower": "alphabet"}], "id": "GOOGL"}
+{"label": "COMPANY", "pattern": [{"lower": "alphabet"}, {"lower": "inc"}], "id": "GOOGL"}
+{"label": "TICKER", "pattern": [{"text": "GOOG"}], "id": "GOOG"}
+{"label": "TICKER", "pattern": [{"lower": "goog"}], "id": "GOOG"}
+{"label": "COMPANY", "pattern": [{"lower": "alphabet"}, {"lower": "inc"}, {"lower": "class"}, {"lower": "c"}], "id": "GOOG"}
+{"label": "TICKER", "pattern": [{"text": "META"}], "id": "META"}
+{"label": "TICKER", "pattern": [{"lower": "meta"}], "id": "META"}
+{"label": "COMPANY", "pattern": [{"lower": "meta"}, {"lower": "platforms"}], "id": "META"}
+{"label": "TICKER", "pattern": [{"text": "TSLA"}], "id": "TSLA"}
+{"label": "TICKER", "pattern": [{"lower": "tsla"}], "id": "TSLA"}
+{"label": "COMPANY", "pattern": [{"lower": "tesla"}], "id": "TSLA"}
+{"label": "COMPANY", "pattern": [{"lower": "tesla"}, {"lower": "inc"}], "id": "TSLA"}
+{"label": "TICKER", "pattern": [{"text": "AVGO"}], "id": "AVGO"}
+{"label": "TICKER", "pattern": [{"lower": "avgo"}], "id": "AVGO"}
+{"label": "COMPANY", "pattern": [{"lower": "broadcom"}], "id": "AVGO"}
+{"label": "COMPANY", "pattern": [{"lower": "broadcom"}, {"lower": "inc"}], "id": "AVGO"}
+{"label": "TICKER", "pattern": [{"text": "JPM"}], "id": "JPM"}
+{"label": "TICKER", "pattern": [{"lower": "jpm"}], "id": "JPM"}
+{"label": "COMPANY", "pattern": [{"lower": "jpmorgan"}, {"lower": "chase"}], "id": "JPM"}
+{"label": "TICKER", "pattern": [{"text": "LLY"}], "id": "LLY"}
+{"label": "TICKER", "pattern": [{"lower": "lly"}], "id": "LLY"}
+{"label": "COMPANY", "pattern": [{"lower": "eli"}, {"lower": "lilly"}], "id": "LLY"}
+{"label": "TICKER", "pattern": [{"text": "V"}], "id": "V"}
+{"label": "TICKER", "pattern": [{"lower": "v"}], "id": "V"}
+{"label": "COMPANY", "pattern": [{"lower": "visa"}], "id": "V"}
+{"label": "COMPANY", "pattern": [{"lower": "visa"}, {"lower": "inc"}], "id": "V"}
+{"label": "TICKER", "pattern": [{"text": "UNH"}], "id": "UNH"}
+{"label": "TICKER", "pattern": [{"lower": "unh"}], "id": "UNH"}
+{"label": "COMPANY", "pattern": [{"lower": "unitedhealth"}], "id": "UNH"}
+{"label": "COMPANY", "pattern": [{"lower": "unitedhealth"}, {"lower": "group"}], "id": "UNH"}
+{"label": "TICKER", "pattern": [{"text": "XOM"}], "id": "XOM"}
+{"label": "TICKER", "pattern": [{"lower": "xom"}], "id": "XOM"}
+{"label": "COMPANY", "pattern": [{"lower": "exxon"}, {"lower": "mobil"}], "id": "XOM"}
+{"label": "TICKER", "pattern": [{"text": "MA"}], "id": "MA"}
+{"label": "TICKER", "pattern": [{"lower": "ma"}], "id": "MA"}
+{"label": "COMPANY", "pattern": [{"lower": "mastercard"}], "id": "MA"}
+{"label": "COMPANY", "pattern": [{"lower": "mastercard"}, {"lower": "inc"}], "id": "MA"}
+{"label": "TICKER", "pattern": [{"text": "JNJ"}], "id": "JNJ"}
+{"label": "TICKER", "pattern": [{"lower": "jnj"}], "id": "JNJ"}
+{"label": "COMPANY", "pattern": [{"lower": "johnson"}, {"lower": "&"}, {"lower": "johnson"}], "id": "JNJ"}
+{"label": "TICKER", "pattern": [{"text": "HD"}], "id": "HD"}
+{"label": "TICKER", "pattern": [{"lower": "hd"}], "id": "HD"}
+{"label": "COMPANY", "pattern": [{"lower": "home"}, {"lower": "depot"}], "id": "HD"}
+{"label": "TICKER", "pattern": [{"text": "PG"}], "id": "PG"}
+{"label": "TICKER", "pattern": [{"lower": "pg"}], "id": "PG"}
+{"label": "COMPANY", "pattern": [{"lower": "procter"}, {"lower": "&"}, {"lower": "gamble"}], "id": "PG"}
+{"label": "TICKER", "pattern": [{"text": "COST"}], "id": "COST"}
+{"label": "TICKER", "pattern": [{"lower": "cost"}], "id": "COST"}
+{"label": "COMPANY", "pattern": [{"lower": "costco"}, {"lower": "wholesale"}], "id": "COST"}
+{"label": "TICKER", "pattern": [{"text": "MRK"}], "id": "MRK"}
+{"label": "TICKER", "pattern": [{"lower": "mrk"}], "id": "MRK"}
+{"label": "COMPANY", "pattern": [{"lower": "merck"}], "id": "MRK"}
+{"label": "COMPANY", "pattern": [{"lower": "merck"}, {"lower": "&"}, {"lower": "co"}], "id": "MRK"}
+{"label": "TICKER", "pattern": [{"text": "ABBV"}], "id": "ABBV"}
+{"label": "TICKER", "pattern": [{"lower": "abbv"}], "id": "ABBV"}
+{"label": "COMPANY", "pattern": [{"lower": "abbvie"}], "id": "ABBV"}
+{"label": "COMPANY", "pattern": [{"lower": "abbvie"}, {"lower": "inc"}], "id": "ABBV"}
+{"label": "TICKER", "pattern": [{"text": "CVX"}], "id": "CVX"}
+{"label": "TICKER", "pattern": [{"lower": "cvx"}], "id": "CVX"}
+{"label": "COMPANY", "pattern": [{"lower": "chevron"}], "id": "CVX"}
+{"label": "COMPANY", "pattern": [{"lower": "chevron"}, {"lower": "corp"}], "id": "CVX"}
+{"label": "TICKER", "pattern": [{"text": "CRM"}], "id": "CRM"}
+{"label": "TICKER", "pattern": [{"lower": "crm"}], "id": "CRM"}
+{"label": "COMPANY", "pattern": [{"lower": "salesforce"}], "id": "CRM"}
+{"label": "COMPANY", "pattern": [{"lower": "salesforce"}, {"lower": "inc"}], "id": "CRM"}
+{"label": "TICKER", "pattern": [{"text": "BAC"}], "id": "BAC"}
+{"label": "TICKER", "pattern": [{"lower": "bac"}], "id": "BAC"}
+{"label": "COMPANY", "pattern": [{"lower": "bank"}, {"lower": "of"}, {"lower": "america"}], "id": "BAC"}
+{"label": "TICKER", "pattern": [{"text": "NFLX"}], "id": "NFLX"}
+{"label": "TICKER", "pattern": [{"lower": "nflx"}], "id": "NFLX"}
+{"label": "COMPANY", "pattern": [{"lower": "netflix"}], "id": "NFLX"}
+{"label": "COMPANY", "pattern": [{"lower": "netflix"}, {"lower": "inc"}], "id": "NFLX"}
+{"label": "TICKER", "pattern": [{"text": "AMD"}], "id": "AMD"}
+{"label": "TICKER", "pattern": [{"lower": "amd"}], "id": "AMD"}
+{"label": "COMPANY", "pattern": [{"lower": "advanced"}, {"lower": "micro"}, {"lower": "devices"}], "id": "AMD"}
+{"label": "TICKER", "pattern": [{"text": "KO"}], "id": "KO"}
+{"label": "TICKER", "pattern": [{"lower": "ko"}], "id": "KO"}
+{"label": "COMPANY", "pattern": [{"lower": "coca-cola"}], "id": "KO"}
+{"label": "COMPANY", "pattern": [{"lower": "coca-cola"}, {"lower": "co"}], "id": "KO"}
+{"label": "TICKER", "pattern": [{"text": "PEP"}], "id": "PEP"}
+{"label": "TICKER", "pattern": [{"lower": "pep"}], "id": "PEP"}
+{"label": "COMPANY", "pattern": [{"lower": "pepsico"}], "id": "PEP"}
+{"label": "COMPANY", "pattern": [{"lower": "pepsico"}, {"lower": "inc"}], "id": "PEP"}
+{"label": "TICKER", "pattern": [{"text": "TMO"}], "id": "TMO"}
+{"label": "TICKER", "pattern": [{"lower": "tmo"}], "id": "TMO"}
+{"label": "COMPANY", "pattern": [{"lower": "thermo"}, {"lower": "fisher"}, {"lower": "scientific"}], "id": "TMO"}
+{"label": "TICKER", "pattern": [{"text": "WMT"}], "id": "WMT"}
+{"label": "TICKER", "pattern": [{"lower": "wmt"}], "id": "WMT"}
+{"label": "COMPANY", "pattern": [{"lower": "walmart"}], "id": "WMT"}
+{"label": "COMPANY", "pattern": [{"lower": "walmart"}, {"lower": "inc"}], "id": "WMT"}
+{"label": "TICKER", "pattern": [{"text": "ACN"}], "id": "ACN"}
+{"label": "TICKER", "pattern": [{"lower": "acn"}], "id": "ACN"}
+{"label": "COMPANY", "pattern": [{"lower": "accenture"}], "id": "ACN"}
+{"label": "COMPANY", "pattern": [{"lower": "accenture"}, {"lower": "plc"}], "id": "ACN"}
+{"label": "TICKER", "pattern": [{"text": "MCD"}], "id": "MCD"}
+{"label": "TICKER", "pattern": [{"lower": "mcd"}], "id": "MCD"}
+{"label": "COMPANY", "pattern": [{"lower": "mcdonald's"}], "id": "MCD"}
+{"label": "COMPANY", "pattern": [{"lower": "mcdonald's"}, {"lower": "corp"}], "id": "MCD"}
+{"label": "TICKER", "pattern": [{"text": "CSCO"}], "id": "CSCO"}
+{"label": "TICKER", "pattern": [{"lower": "csco"}], "id": "CSCO"}
+{"label": "COMPANY", "pattern": [{"lower": "cisco"}, {"lower": "systems"}], "id": "CSCO"}
+{"label": "TICKER", "pattern": [{"text": "ABT"}], "id": "ABT"}
+{"label": "TICKER", "pattern": [{"lower": "abt"}], "id": "ABT"}
+{"label": "COMPANY", "pattern": [{"lower": "abbott"}, {"lower": "laboratories"}], "id": "ABT"}
+{"label": "TICKER", "pattern": [{"text": "GS"}], "id": "GS"}
+{"label": "TICKER", "pattern": [{"lower": "gs"}], "id": "GS"}
+{"label": "COMPANY", "pattern": [{"lower": "goldman"}, {"lower": "sachs"}], "id": "GS"}
+{"label": "TICKER", "pattern": [{"text": "MS"}], "id": "MS"}
+{"label": "TICKER", "pattern": [{"lower": "ms"}], "id": "MS"}
+{"label": "COMPANY", "pattern": [{"lower": "morgan"}, {"lower": "stanley"}], "id": "MS"}
+{"label": "TICKER", "pattern": [{"text": "NOW"}], "id": "NOW"}
+{"label": "TICKER", "pattern": [{"lower": "now"}], "id": "NOW"}
+{"label": "COMPANY", "pattern": [{"lower": "servicenow"}], "id": "NOW"}
+{"label": "COMPANY", "pattern": [{"lower": "servicenow"}, {"lower": "inc"}], "id": "NOW"}
+{"label": "TICKER", "pattern": [{"text": "INTC"}], "id": "INTC"}
+{"label": "TICKER", "pattern": [{"lower": "intc"}], "id": "INTC"}
+{"label": "COMPANY", "pattern": [{"lower": "intel"}], "id": "INTC"}
+{"label": "COMPANY", "pattern": [{"lower": "intel"}, {"lower": "corp"}], "id": "INTC"}
+{"label": "TICKER", "pattern": [{"text": "TXN"}], "id": "TXN"}
+{"label": "TICKER", "pattern": [{"lower": "txn"}], "id": "TXN"}
+{"label": "COMPANY", "pattern": [{"lower": "texas"}, {"lower": "instruments"}], "id": "TXN"}
+{"label": "TICKER", "pattern": [{"text": "QCOM"}], "id": "QCOM"}
+{"label": "TICKER", "pattern": [{"lower": "qcom"}], "id": "QCOM"}
+{"label": "COMPANY", "pattern": [{"lower": "qualcomm"}], "id": "QCOM"}
+{"label": "COMPANY", "pattern": [{"lower": "qualcomm"}, {"lower": "inc"}], "id": "QCOM"}
+{"label": "TICKER", "pattern": [{"text": "AMGN"}], "id": "AMGN"}
+{"label": "TICKER", "pattern": [{"lower": "amgn"}], "id": "AMGN"}
+{"label": "COMPANY", "pattern": [{"lower": "amgen"}], "id": "AMGN"}
+{"label": "COMPANY", "pattern": [{"lower": "amgen"}, {"lower": "inc"}], "id": "AMGN"}
+{"label": "TICKER", "pattern": [{"text": "GE"}], "id": "GE"}
+{"label": "TICKER", "pattern": [{"lower": "ge"}], "id": "GE"}
+{"label": "COMPANY", "pattern": [{"lower": "ge"}, {"lower": "aerospace"}], "id": "GE"}
+{"label": "TICKER", "pattern": [{"text": "RTX"}], "id": "RTX"}
+{"label": "TICKER", "pattern": [{"lower": "rtx"}], "id": "RTX"}
+{"label": "COMPANY", "pattern": [{"lower": "rtx"}], "id": "RTX"}
+{"label": "COMPANY", "pattern": [{"lower": "rtx"}, {"lower": "corp"}], "id": "RTX"}
+{"label": "TICKER", "pattern": [{"text": "CAT"}], "id": "CAT"}
+{"label": "TICKER", "pattern": [{"lower": "cat"}], "id": "CAT"}
+{"label": "COMPANY", "pattern": [{"lower": "caterpillar"}], "id": "CAT"}
+{"label": "COMPANY", "pattern": [{"lower": "caterpillar"}, {"lower": "inc"}], "id": "CAT"}
+{"label": "TICKER", "pattern": [{"text": "SPGI"}], "id": "SPGI"}
+{"label": "TICKER", "pattern": [{"lower": "spgi"}], "id": "SPGI"}
+{"label": "COMPANY", "pattern": [{"lower": "s&p"}, {"lower": "global"}], "id": "SPGI"}
+{"label": "TICKER", "pattern": [{"text": "BLK"}], "id": "BLK"}
+{"label": "TICKER", "pattern": [{"lower": "blk"}], "id": "BLK"}
+{"label": "COMPANY", "pattern": [{"lower": "blackrock"}], "id": "BLK"}
+{"label": "COMPANY", "pattern": [{"lower": "blackrock"}, {"lower": "inc"}], "id": "BLK"}
+{"label": "TICKER", "pattern": [{"text": "DE"}], "id": "DE"}
+{"label": "TICKER", "pattern": [{"lower": "de"}], "id": "DE"}
+{"label": "COMPANY", "pattern": [{"lower": "deere"}], "id": "DE"}
+{"label": "COMPANY", "pattern": [{"lower": "deere"}, {"lower": "&"}, {"lower": "co"}], "id": "DE"}
+{"label": "TICKER", "pattern": [{"text": "PFE"}], "id": "PFE"}
+{"label": "TICKER", "pattern": [{"lower": "pfe"}], "id": "PFE"}
+{"label": "COMPANY", "pattern": [{"lower": "pfizer"}], "id": "PFE"}
+{"label": "COMPANY", "pattern": [{"lower": "pfizer"}, {"lower": "inc"}], "id": "PFE"}
+{"label": "TICKER", "pattern": [{"text": "T"}], "id": "T"}
+{"label": "TICKER", "pattern": [{"lower": "t"}], "id": "T"}
+{"label": "COMPANY", "pattern": [{"lower": "at&t"}], "id": "T"}
+{"label": "COMPANY", "pattern": [{"lower": "at&t"}, {"lower": "inc"}], "id": "T"}
+{"label": "TICKER", "pattern": [{"text": "VZ"}], "id": "VZ"}
+{"label": "TICKER", "pattern": [{"lower": "vz"}], "id": "VZ"}
+{"label": "COMPANY", "pattern": [{"lower": "verizon"}, {"lower": "communications"}], "id": "VZ"}
+{"label": "COMPANY", "pattern": [{"lower": "apple"}], "id": "AAPL"}
+{"label": "COMPANY", "pattern": [{"lower": "microsoft"}], "id": "MSFT"}
+{"label": "COMPANY", "pattern": [{"lower": "nvidia"}], "id": "NVDA"}
+{"label": "COMPANY", "pattern": [{"lower": "amazon"}], "id": "AMZN"}
+{"label": "COMPANY", "pattern": [{"lower": "alphabet"}], "id": "GOOGL"}
+{"label": "COMPANY", "pattern": [{"lower": "google"}], "id": "GOOGL"}
+{"label": "COMPANY", "pattern": [{"lower": "meta"}], "id": "META"}
+{"label": "COMPANY", "pattern": [{"lower": "facebook"}], "id": "META"}
+{"label": "COMPANY", "pattern": [{"lower": "tesla"}], "id": "TSLA"}
+{"label": "COMPANY", "pattern": [{"lower": "jpmorgan"}], "id": "JPM"}
+{"label": "COMPANY", "pattern": [{"lower": "jp"}, {"lower": "morgan"}], "id": "JPM"}
+{"label": "COMPANY", "pattern": [{"lower": "chase"}], "id": "JPM"}
+{"label": "COMPANY", "pattern": [{"lower": "goldman"}], "id": "GS"}
+{"label": "COMPANY", "pattern": [{"lower": "goldman"}, {"lower": "sachs"}], "id": "GS"}
+{"label": "COMPANY", "pattern": [{"lower": "morgan"}, {"lower": "stanley"}], "id": "MS"}
+{"label": "COMPANY", "pattern": [{"lower": "bank"}, {"lower": "of"}, {"lower": "america"}], "id": "BAC"}
+{"label": "COMPANY", "pattern": [{"lower": "bofa"}], "id": "BAC"}
+{"label": "COMPANY", "pattern": [{"lower": "exxon"}], "id": "XOM"}
+{"label": "COMPANY", "pattern": [{"lower": "exxonmobil"}], "id": "XOM"}
+{"label": "COMPANY", "pattern": [{"lower": "chevron"}], "id": "CVX"}
+{"label": "COMPANY", "pattern": [{"lower": "walmart"}], "id": "WMT"}
+{"label": "COMPANY", "pattern": [{"lower": "at&t"}], "id": "T"}
+{"label": "COMPANY", "pattern": [{"lower": "verizon"}], "id": "VZ"}
+{"label": "COMPANY", "pattern": [{"lower": "ge"}, {"lower": "aerospace"}], "id": "GE"}
+{"label": "COMPANY", "pattern": [{"lower": "pfizer"}], "id": "PFE"}
+{"label": "COMPANY", "pattern": [{"lower": "intel"}], "id": "INTC"}
+{"label": "COMPANY", "pattern": [{"lower": "amd"}], "id": "AMD"}

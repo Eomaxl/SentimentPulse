@@ -1,0 +1,8 @@
+{
+  "VADER": 0.5051,
+  "LoughranMcDonald": 0.4731,
+  "FinBERT_zero_shot": 0.7584,
+  "FinBERT_fine_tuned": 0.9231,
+  "fine_tuning_improvement_over_zero_shot": 0.1647,
+  "phase1_exit_criteria_met": true
+}

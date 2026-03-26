@@ -1,0 +1,68 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  # ── Python services ──────────────────────────────────────────────────────────
+  python-tests:
+    name: Python tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install root + all service deps
+        run: |
+          pip install --upgrade pip
+          pip install -e ".[model,pipeline]"
+          pip install \
+            kafka-python psycopg2-binary redis pydantic-settings loguru \
+            fastapi "uvicorn[standard]" asyncpg "redis[hiredis]" pydantic \
+            httpx pytest pytest-anyio
+
+      - name: Run classifier tests
+        run: |
+          PYTHONPATH=sentiment_classifier/src \
+          python -m pytest sentiment_classifier/tests/ -v
+
+      - name: Run persistence tests
+        run: |
+          PYTHONPATH=sentiment_persistence/src \
+          python -m pytest sentiment_persistence/tests/ -v
+
+      - name: Run API tests
+        run: |
+          PYTHONPATH=sentiment_api/src \
+          python -m pytest sentiment_api/tests/ -v
+
+  # ── TypeScript / React ───────────────────────────────────────────────────────
+  dashboard-build:
+    name: Dashboard build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sentiment_dashboard
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: sentiment_dashboard/package-lock.json
+
+      - name: Install deps
+        run: npm ci
+
+      - name: TypeScript + Vite build
+        run: npm run build
